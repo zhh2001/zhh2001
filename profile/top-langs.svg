@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="131.14"
+          width="131.1"
           height="8"
           fill="#3572A5"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="131.14"
+          x="131.1"
           y="0"
-          width="43.93"
+          width="43.91"
           height="8"
           fill="#7055b5"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="175.07"
+          x="175.01"
           y="0"
-          width="37.46"
+          width="37.44"
           height="8"
           fill="#00ADD8"
         />
@@ -166,7 +166,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="212.53"
+          x="212.45"
           y="0"
           width="11.4"
           height="8"
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="223.93"
+          x="223.85"
           y="0"
-          width="19.560000000000002"
+          width="19.57"
           height="8"
           fill="#89e051"
         />
@@ -186,9 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="233.49"
+          x="233.42"
           y="0"
-          width="17.19"
+          width="17.27"
           height="8"
           fill="#427819"
         />
@@ -196,9 +196,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="240.68"
+          x="240.69"
           y="0"
-          width="16.35"
+          width="16.34"
           height="8"
           fill="#41b883"
         />
@@ -208,7 +208,7 @@
           data-testid="lang-progress"
           x="247.03"
           y="0"
-          width="12.97"
+          width="12.96"
           height="8"
           fill="#b07219"
         />
@@ -219,7 +219,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Python 52.45%
+        Python 52.44%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
@@ -254,7 +254,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#427819" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Makefile 2.88%
+        Makefile 2.91%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
